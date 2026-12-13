@@ -1,0 +1,6 @@
+{
+  "name": "KIMI — GRIDO1 Racing Systems / Kimi Antonelli",
+  "description": "Kimi Antonelli, driver_012 of GRIDO1 Racing Systems — rookie Mercedes-AMG F1 season 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
